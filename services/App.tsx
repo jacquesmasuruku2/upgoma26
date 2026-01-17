@@ -119,9 +119,9 @@ const App: React.FC = () => {
           <img 
             src={HERO_BG_URL} 
             alt="Campus UPG Background" 
-            className="w-full h-full object-cover brightness-[0.45] blur-[3px] scale-105"
+            className="w-full h-full object-cover brightness-[0.75] scale-105"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-upgBlue/40 via-transparent to-upgBlue/80 dark:to-slate-950/90"></div>
+          <div className="absolute inset-0 bg-gradient-to-b from-upgBlue/30 via-transparent to-upgBlue/80 dark:to-slate-950/90"></div>
         </div>
         <div className="relative z-10 max-w-7xl mx-auto px-4 text-center text-white">
           <div className="mb-6 inline-block bg-upgGold text-upgBlue px-5 py-2 rounded-full font-bold text-xs tracking-[0.2em] animate-bounce shadow-lg">
