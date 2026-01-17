@@ -119,19 +119,20 @@ const App: React.FC = () => {
           <img 
             src={HERO_BG_URL} 
             alt="Campus UPG Background" 
-            className="w-full h-full object-cover brightness-[0.75] scale-105"
+            className="w-full h-full object-cover brightness-100 scale-100"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-upgBlue/30 via-transparent to-upgBlue/80 dark:to-slate-950/90"></div>
+          {/* Dégradé optimisé : assez sombre en haut/bas pour le texte, transparent au milieu pour voir le campus */}
+          <div className="absolute inset-0 bg-gradient-to-b from-upgBlue/60 via-black/10 to-upgBlue/90 dark:to-slate-950/95"></div>
         </div>
         <div className="relative z-10 max-w-7xl mx-auto px-4 text-center text-white">
           <div className="mb-6 inline-block bg-upgGold text-upgBlue px-5 py-2 rounded-full font-bold text-xs tracking-[0.2em] animate-bounce shadow-lg">
             INSCRIPTIONS OUVERTES - SYSTÈME LMD {new Date().getFullYear()}
           </div>
-          <h1 className="font-serif text-5xl md:text-8xl font-bold mb-6 leading-tight animate-in fade-in slide-in-from-bottom-8 duration-700 text-shadow-lg">
+          <h1 className="font-serif text-5xl md:text-8xl font-bold mb-6 leading-tight animate-in fade-in slide-in-from-bottom-8 duration-700 [text-shadow:_0_4px_8px_rgba(0,0,0,0.8)]">
             Forger l'Avenir par <br /> 
             <span className="text-upgGold italic font-light">l'Excellence Polytechnique</span>
           </h1>
-          <p className="text-xl md:text-2xl mb-10 text-slate-200 max-w-3xl mx-auto animate-in fade-in slide-in-from-bottom-10 delay-300 duration-700 font-light italic">
+          <p className="text-xl md:text-2xl mb-10 text-slate-100 max-w-3xl mx-auto animate-in fade-in slide-in-from-bottom-10 delay-300 duration-700 font-light italic [text-shadow:_0_2px_4px_rgba(0,0,0,0.6)]">
             Une institution d'élite au cœur de Goma, dédiée à l'innovation technologique et au développement durable de la RD Congo.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 animate-in fade-in slide-in-from-bottom-12 delay-500 duration-700">
